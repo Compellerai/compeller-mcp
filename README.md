@@ -17,7 +17,6 @@ https://compeller.ai/api/mcp
 - **Version:** `0.5.0`
 - **Transport:** Streamable HTTP JSON-RPC over HTTPS
 - **Official MCP Registry:** <https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.compeller%2Fcompel>
-- **Smithery:** <https://smithery.ai/servers/info-nijd/compeller>
 
 ## Quick config
 
